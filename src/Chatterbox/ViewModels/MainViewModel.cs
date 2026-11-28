@@ -1,4 +1,4 @@
-﻿namespace Chatterbox.ViewModels;
+namespace Chatterbox.ViewModels;
 
 public class MainViewModel : BaseViewModel
 {

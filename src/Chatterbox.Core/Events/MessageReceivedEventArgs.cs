@@ -1,4 +1,4 @@
-﻿namespace Chatterbox.Core.Events;
+namespace Chatterbox.Core.Events;
 
 public class MessageReceivedEventArgs
 {
